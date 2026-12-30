@@ -1,11 +1,11 @@
 {
-  "version": "1.8.7",
-  "tag": "v1.8.7",
-  "published_at": "2026-12-30T09:02:18Z",
-  "notes": "v1.8.7 更新亮点\n支持资金往来结算票据，按行显示项目、数量、标准、金额，保留票号前导零。明细与合计不符或盖章处识别有分歧时请单张核对。\n从本版起，软件内点击「一键更新」即可自动下载、校验、备份、安装并重启，无需单独下载助手。更新前请保存工作并暂停热文件夹监听。\nv1.8.5 用户本次下载后仍须点击「立即重启完成更新」。v1.7.0 或希望首次也自动完整备份的用户可在发布页下载 invoice-vault-update.exe，仅需一次。请保留原目录。",
+  "version": "1.8.8",
+  "tag": "v1.8.8",
+  "published_at": "2026-12-30T09:25:07Z",
+  "notes": "v1.8.8 更新亮点\n修复旧台账已退出但保留热文件夹监听设置时升级失败、中文错误提示乱码的问题。\nv1.7.0 用户及首次升级失败的用户请下载本版 invoice-vault-update.exe。请核对旧程序路径，处理完排队图片，按提示退出台账和共享服务，由助手备份、校验并重启。\nv1.8.7 用户可暂停热文件夹监听后在软件内一键更新，升级后可以重新开启。v1.8.8 起更新会自动暂停空闲监听。",
   "asset_name": "invoice-vault-windows-portable.zip",
-  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.8.7/invoice-vault-windows-portable.zip",
-  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.8.7",
-  "size_bytes": 105472767,
-  "sha256": "97f254efb73f877915ee6dde251e01618a34356f29b706de71904182fe8680f0"
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.8.8/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.8.8",
+  "size_bytes": 105475061,
+  "sha256": "11fe3014b92d069331d77a4283914ea1fb4a1587ca78fc7cc801204867dcd400"
 }
