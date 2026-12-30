@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "tag": "v1.8.0",
-  "published_at": "2026-12-30T04:30:18Z",
-  "notes": "v1.8.0 更新亮点：\n1. 新入库必须填写提交人和所属项目。缺少归属的扫描件进入待核对队列，不影响历史台账。\n2. 选项目可带出负责人、归属公司及档案税号。入库页记住上次归属，支持手动更换或清除。\n3. 在台账详情点击「编辑票面」修正票号、日期、金额、税率、购销方等。保存时重新查重并记录修改，保留原图和出入库状态。\n4. 优化离线识别和旋转纠偏，重复图片复用识别结果并重新查重。票号识别冲突时需单张核对。\n5. 新增「常用筛选」和「待补归属」，可筛出旧票后批量改归属。精简 Windows 包，保留本地 OCR 模型。\n6. 修复并发出入库重复记账、统计年份和筛选导出流水范围。恢复 JSON 备份时带回新导入票据的关联流水，原图需另行备份。\n",
+  "version": "1.8.2",
+  "tag": "v1.8.2",
+  "published_at": "2026-12-30T05:10:15Z",
+  "notes": "v1.8.2 更新亮点\n从 v1.8.0 及更早版本升级，旧更新器可能无法自动重启。请先处理完待核对票据并退出软件。将新版解压到新文件夹，首次运行前把原来的整个 data 文件夹复制到新版 exe 旁。保留旧目录，核对台账、流水和图片后再继续录入。\n1. 高拍仪可勾选「连续拍摄，结束后统一核对」。最多同时保留 4 张正在识别、排队或等待重试的照片，每张沿用拍摄时的提交人和项目。\n2. 二维码清晰时先显示票号和可用的价税合计。预读只供参考，正式结果仍经过本地票面识别、字段校验和查重。\n3. 打开镜头时预热识别引擎。清晰数电票用缩略图定位、原分辨率读字，核对未通过时继续完整识别。票号冲突需人工确认。\n4. 后续升级会先确认更新程序已启动，再退出当前版本。新版本首次打开旧台账前，自动备份并校验数据库，同时保留配置副本。最近两份快照位于 data/_upgrade_backups，票据图片仍在 data/uploads。\n",
   "asset_name": "invoice-vault-windows-portable.zip",
-  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.8.0/invoice-vault-windows-portable.zip",
-  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.8.0",
-  "size_bytes": 105394385,
-  "sha256": "8489454f206bbc8610326d36ce4a46f154fb839f8b0e4e49732ac7b9304ea5ad"
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.8.2/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.8.2",
+  "size_bytes": 105410014,
+  "sha256": "9651203274daa165ce8d4b6cc8527c31fc16ee3d842f8bcc43ca82f4790a55f4"
 }
