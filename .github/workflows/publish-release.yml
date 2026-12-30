@@ -22,6 +22,8 @@ jobs:
         run: |
           cat chunks/part.* > invoice-vault-windows-portable.zip
           sha256sum -c SHA256SUMS.txt
+          cat helper/part.* > invoice-vault-update.exe
+          sha256sum -c invoice-vault-update.sha256
           TAG=$(jq -r '.tag' latest.json)
           VER=$(jq -r '.version' latest.json)
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
@@ -38,6 +40,8 @@ jobs:
           files: |
             invoice-vault-windows-portable.zip
             SHA256SUMS.txt
+            invoice-vault-update.exe
+            invoice-vault-update.sha256
             latest.json
 
       - name: Clean up temporary staging branch

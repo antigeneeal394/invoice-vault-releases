@@ -1,11 +1,11 @@
 {
-  "version": "1.8.5",
-  "tag": "v1.8.5",
-  "published_at": "2026-12-30T08:25:41Z",
-  "notes": "v1.8.5 更新亮点\n旧版升级可在本版本发布页下载 invoice-vault-update.exe。打开助手，核对路径并点击「立即升级」，再正常退出旧版。助手自动备份并校验 data，在原位置升级，完成后自动打开台账。无需手动备份或解压。\n台账可直接新增发票和逐行删除，删除前显示票号要求确认。快速录入时光标不会跳回票号框。状态、操作、统计、流水及导出统一使用「归档」和「取消归档」，保留原有归档状态与流水。\n高拍仪连拍时可提前处理下一张的图片，按拍摄顺序识别、查重、入库。清晰规整的票面减少重复处理，疑难票据保留复读和人工核对。\n更新窗口显示当前程序、台账目录和上次更新结果。下载后须确认重启，程序会核对新版和数据目录，安装失败时保留恢复所需的文件。\n连续拍摄建议选「连拍 4:3（1920×1440）」，填写提交人和所属项目，勾选「归属齐全且无重复时自动入库并继续连拍」。从按下快门计时，包含排队、识别、查重和自动入库。小字不清时请提高分辨率。拍摄频率、设备性能、图像质量和复核都会影响耗时。\n",
+  "version": "1.8.7",
+  "tag": "v1.8.7",
+  "published_at": "2026-12-30T09:02:18Z",
+  "notes": "v1.8.7 更新亮点\n支持资金往来结算票据，按行显示项目、数量、标准、金额，保留票号前导零。明细与合计不符或盖章处识别有分歧时请单张核对。\n从本版起，软件内点击「一键更新」即可自动下载、校验、备份、安装并重启，无需单独下载助手。更新前请保存工作并暂停热文件夹监听。\nv1.8.5 用户本次下载后仍须点击「立即重启完成更新」。v1.7.0 或希望首次也自动完整备份的用户可在发布页下载 invoice-vault-update.exe，仅需一次。请保留原目录。",
   "asset_name": "invoice-vault-windows-portable.zip",
-  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.8.5/invoice-vault-windows-portable.zip",
-  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.8.5",
-  "size_bytes": 105443547,
-  "sha256": "c40c8d70e4ef9c676cd5fb38a91a13439924acde97abe0db6b4fe6d6f85e6379"
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.8.7/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.8.7",
+  "size_bytes": 105472767,
+  "sha256": "97f254efb73f877915ee6dde251e01618a34356f29b706de71904182fe8680f0"
 }
