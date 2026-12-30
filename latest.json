@@ -1,0 +1,11 @@
+{
+  "version": "1.7.0",
+  "tag": "v1.7.0",
+  "published_at": "2026-12-30T03:06:49Z",
+  "notes": "v1.7.0 更新亮点：\n1. 软件内一键检测与自动更新：启动时后台静默检测更新，有新版在左下角红点提示；点一下即可在线下载（带实时进度与 SHA-256 校验），严格保留 data/ 目录全部台账数据库与原图，自动原地替换并重启。\n2. 支持国内加速镜像切换 & 本地 .zip 离线包一键原地升级：断网或外网较慢时也可直接导入新版 .zip 一键无损升级。\n3. 完整包含得力 GK632 等 4:3 高拍仪专项优化（最高 4608×3456 满像素协商、黑垫白线抗干扰、高铁票/小票切边、放票稳像自动拍、反光/偏暗提醒）与扫描全能王级多桌面自动裁剪增亮。",
+  "asset_name": "invoice-vault-windows-portable.zip",
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.7.0/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.7.0",
+  "size_bytes": 126509571,
+  "sha256": "2dcd361c617c1f5fea8cb9e13d45fae90c460c4c80a1804fb7b74fdea33f24cc"
+}

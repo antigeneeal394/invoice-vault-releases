@@ -1,0 +1,46 @@
+name: Publish Release Package
+
+on:
+  push:
+    branches:
+      - "stage-*"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staged package chunks
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Reassemble and verify SHA-256 checksum
+        id: meta
+        run: |
+          cat chunks/part.* > invoice-vault-windows-portable.zip
+          sha256sum -c SHA256SUMS.txt
+          TAG=$(jq -r '.tag' latest.json)
+          VER=$(jq -r '.version' latest.json)
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          ls -lh invoice-vault-windows-portable.zip SHA256SUMS.txt latest.json
+
+      - name: Publish public GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: 票据出入库台账 ${{ steps.meta.outputs.tag }}（Windows 独立桌面客户端）
+          body_path: release_notes.md
+          make_latest: true
+          files: |
+            invoice-vault-windows-portable.zip
+            SHA256SUMS.txt
+            latest.json
+
+      - name: Clean up temporary staging branch
+        if: always()
+        run: |
+          git push origin --delete "$GITHUB_REF_NAME" || true
