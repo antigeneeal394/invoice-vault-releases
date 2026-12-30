@@ -32,7 +32,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
-          name: 票据出入库台账 ${{ steps.meta.outputs.tag }}（Windows 独立桌面客户端）
+          name: 发票台账 ${{ steps.meta.outputs.tag }}（Windows 独立桌面客户端）
           body_path: release_notes.md
           make_latest: true
           files: |
