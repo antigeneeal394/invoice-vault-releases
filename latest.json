@@ -1,11 +1,11 @@
 {
-  "version": "1.9.0",
-  "tag": "v1.9.0",
-  "published_at": "2026-12-31T02:17:54Z",
-  "notes": "v1.9.0 更新亮点（支持在原软件内直接一键升级，无需下载额外软件）\n1. 软件内一键更新增强：新增下载中断自动断点续传与 GitHub 直连受阻自动切换国内加速线路（仍严格通过官方 SHA-256 校验）；在「本地数据与设置」新增升级历史备份管理，可查看每次升级备份占用空间并安全清理旧备份。\n2. Excel / CSV 历史台账批量导入：支持直接导入电子税务局（数字账户）导出表或本软件导出台账，自动识别中文表头、导入前预览查重、支持批量设为「已归档」作为历史查重底库，并提供标准 Excel 模板下载。\n3. 智能合规与异常审计：在「统计报表」新增自动排查同日同销方同金额多票（疑似重复开票/一单多报）与同销方连号发票（疑似拆分报销），一键直达台账核查；合规体检新增 18 位国标税号 Mod-31 校验、未来开票日期预警及红字冲红发票标识。\n4. 台账日常效率升级：支持「批量取消归档」、批量栏实时显示选中合计金额与税额、一键「导出勾选 Excel」，以及发票详情页「一键复制票面摘要」。",
+  "version": "1.9.1",
+  "tag": "v1.9.1",
+  "published_at": "2026-12-31T06:39:23Z",
+  "notes": "v1.9.1 更新亮点（支持在原软件内直接一键升级，无需下载额外软件）\n1. 全场景独立图片预览窗口：在智能入库预览、台账缩略图、发票详情抽屉、重复预警对比、扫描裁剪预览及 A4 拼版打印预览中，点击任意票样图片均会弹出独立窗口（Windows 桌面版为独立原生窗口，可拖拽缩放、并排比对多张发票）。\n2. 流畅放大缩小与看图操作：支持鼠标滚轮以光标为中心无级缩放（10%–800%）、工具栏 ＋/－ 缩放、左键拖拽平移、双击一键切换适应窗口/放大查看、1:1 原始尺寸、适应窗口、左右 90° 旋转、原图打印及 Esc 快速关闭。\n3. 继承 v1.9.0 全部增强能力：原软件内一键原地升级（断点续传 + 国内加速回退 + 历史备份管理）、Excel/CSV（含电子税务局导出表）批量导入、智能合规异常审计与批量取消归档。",
   "asset_name": "invoice-vault-windows-portable.zip",
-  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.0/invoice-vault-windows-portable.zip",
-  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.9.0",
-  "size_bytes": 105512832,
-  "sha256": "bbf3ff654ecf595fd0ee44968413c558a625b8b163c034fa245da1e91cae457d"
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.1/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.9.1",
+  "size_bytes": 105526838,
+  "sha256": "2048c76b4b1418f57e2d9933084e2d989bad28edb343be7b2f5a9d4b42914841"
 }
