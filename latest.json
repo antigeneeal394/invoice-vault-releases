@@ -1,11 +1,16 @@
 {
-  "version": "1.9.2",
-  "tag": "v1.9.2",
-  "published_at": "2026-12-31T07:04:37Z",
-  "notes": "v1.9.2 更新亮点（修复扫描仪/高拍仪图片反了的问题，支持在原软件内直接一键升级）\n1. 后端全 8 方向与镜像自动纠偏：全面覆盖 90°/180°/270° 旋转、左右镜像、上下翻转及旋转+镜像组合（无论是否带二维码、包含财政票据与通用发票），通过二维码角标定位 + OCR 文本方向投票自动识别并保存为正图，彻底解决扫描图片倒置或左右反字问题。\n2. 高拍仪镜头新增「左右镜像」与「上下翻转」：在「摄像头 / 高拍仪拍照」窗口与 0°/90°/180°/270° 联动，实时画面、绿框四边追踪与拍照输出完全同步并自动记忆；扫描裁剪微调同步新增「左右镜像」。\n3. 已入库发票原图一键纠偏：在「发票详情」原图下方新增「左转 90°」「右转 90°」「倒置 180°」「左右镜像」，此前已存反的票样点击即可直接原地翻正保存。\n4. 完整保留 v1.9.1 独立可缩放看图窗口与 v1.9.0 一键原地升级、Excel/CSV 批量导入与智能合规审计。",
+  "version": "1.9.3",
+  "tag": "v1.9.3",
+  "runtime_abi": "py312-4fdd58bc3c12",
+  "published_at": "2026-12-31T07:54:01Z",
+  "notes": "v1.9.3 更新亮点（零成本中国大陆极速增量更新架构，后续版本秒级更新）\n1. 极速增量补丁更新（约 600 KB，体积缩小 170 倍）：将应用业务字节码与前端界面独立打包为增量补丁（invoice-vault-patch.zip）；升至 v1.9.3 后，后续常规更新仅需下载约 0.6 MB 补丁即可完成 SHA-256 校验、完整备份台账并秒级原地升级；若底层运行库变动则自动回退完整包。\n2. 中国大陆多节点并行竞速 + 4 线程分片下载：全面替换为实测高速可用的国内加速节点池（gh-proxy.com / 香港专线 / EdgeOne / ghproxy.net），默认「智能测速优选」并行探测最快节点，大包自动启用 4 线程 HTTP Range 分片并发下载，遇限速（<120 KB/s）或中断自动切换下一节点。\n3. 更新清单国内 CDN 兜底：若本地网络直连 GitHub 超时，自动通过 jsDelivr 国内 CDN 获取最新版本号与 SHA-256 清单，告别「检测更新超时」。\n4. 完整保留 v1.9.2 全 8 方向/镜像自动纠偏与 v1.9.1 独立可缩放看图窗口，升级安全校验与全量 data/ 备份回滚机制 100% 不变。",
   "asset_name": "invoice-vault-windows-portable.zip",
-  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.2/invoice-vault-windows-portable.zip",
-  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.9.2",
-  "size_bytes": 105533063,
-  "sha256": "9eff59c983fd28e03774c92523ecbd2822629da78aa48c6a522d70a7a62fa800"
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.3/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.9.3",
+  "size_bytes": 105553382,
+  "sha256": "86f95558bc1ac7481192b89dfd8b877a56ebabde6bd3d02bbc5d959484940a0e",
+  "patch_asset_name": "invoice-vault-patch.zip",
+  "patch_download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.3/invoice-vault-patch.zip",
+  "patch_size_bytes": 643485,
+  "patch_sha256": "2743be0ef4b4040c7168d58c06c207579cb99a451d37121e73d41dc4f73c8096"
 }

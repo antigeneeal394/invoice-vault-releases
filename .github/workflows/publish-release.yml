@@ -23,6 +23,9 @@ jobs:
           cat chunks/part.* > invoice-vault-windows-portable.zip
           sha256sum -c SHA256SUMS.txt
           FILES=$'invoice-vault-windows-portable.zip\nSHA256SUMS.txt\nlatest.json'
+          if [ -f invoice-vault-patch.zip ]; then
+            FILES="$FILES"$'\ninvoice-vault-patch.zip'
+          fi
           if ls helper/part.* >/dev/null 2>&1; then
             cat helper/part.* > invoice-vault-update.exe
             sha256sum -c invoice-vault-update.sha256
@@ -38,6 +41,7 @@ jobs:
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
           ls -lh invoice-vault-windows-portable.zip SHA256SUMS.txt latest.json
+          if [ -f invoice-vault-patch.zip ]; then ls -lh invoice-vault-patch.zip; fi
 
       - name: Publish public GitHub Release
         uses: softprops/action-gh-release@v2
