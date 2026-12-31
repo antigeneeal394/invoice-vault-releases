@@ -1,11 +1,11 @@
 {
-  "version": "1.9.1",
-  "tag": "v1.9.1",
-  "published_at": "2026-12-31T06:39:23Z",
-  "notes": "v1.9.1 更新亮点（支持在原软件内直接一键升级，无需下载额外软件）\n1. 全场景独立图片预览窗口：在智能入库预览、台账缩略图、发票详情抽屉、重复预警对比、扫描裁剪预览及 A4 拼版打印预览中，点击任意票样图片均会弹出独立窗口（Windows 桌面版为独立原生窗口，可拖拽缩放、并排比对多张发票）。\n2. 流畅放大缩小与看图操作：支持鼠标滚轮以光标为中心无级缩放（10%–800%）、工具栏 ＋/－ 缩放、左键拖拽平移、双击一键切换适应窗口/放大查看、1:1 原始尺寸、适应窗口、左右 90° 旋转、原图打印及 Esc 快速关闭。\n3. 继承 v1.9.0 全部增强能力：原软件内一键原地升级（断点续传 + 国内加速回退 + 历史备份管理）、Excel/CSV（含电子税务局导出表）批量导入、智能合规异常审计与批量取消归档。",
+  "version": "1.9.2",
+  "tag": "v1.9.2",
+  "published_at": "2026-12-31T07:04:37Z",
+  "notes": "v1.9.2 更新亮点（修复扫描仪/高拍仪图片反了的问题，支持在原软件内直接一键升级）\n1. 后端全 8 方向与镜像自动纠偏：全面覆盖 90°/180°/270° 旋转、左右镜像、上下翻转及旋转+镜像组合（无论是否带二维码、包含财政票据与通用发票），通过二维码角标定位 + OCR 文本方向投票自动识别并保存为正图，彻底解决扫描图片倒置或左右反字问题。\n2. 高拍仪镜头新增「左右镜像」与「上下翻转」：在「摄像头 / 高拍仪拍照」窗口与 0°/90°/180°/270° 联动，实时画面、绿框四边追踪与拍照输出完全同步并自动记忆；扫描裁剪微调同步新增「左右镜像」。\n3. 已入库发票原图一键纠偏：在「发票详情」原图下方新增「左转 90°」「右转 90°」「倒置 180°」「左右镜像」，此前已存反的票样点击即可直接原地翻正保存。\n4. 完整保留 v1.9.1 独立可缩放看图窗口与 v1.9.0 一键原地升级、Excel/CSV 批量导入与智能合规审计。",
   "asset_name": "invoice-vault-windows-portable.zip",
-  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.1/invoice-vault-windows-portable.zip",
-  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.9.1",
-  "size_bytes": 105526838,
-  "sha256": "2048c76b4b1418f57e2d9933084e2d989bad28edb343be7b2f5a9d4b42914841"
+  "download_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/download/v1.9.2/invoice-vault-windows-portable.zip",
+  "release_url": "https://github.com/antigeneeal394/invoice-vault-releases/releases/tag/v1.9.2",
+  "size_bytes": 105533063,
+  "sha256": "9eff59c983fd28e03774c92523ecbd2822629da78aa48c6a522d70a7a62fa800"
 }
