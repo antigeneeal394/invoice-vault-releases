@@ -22,12 +22,21 @@ jobs:
         run: |
           cat chunks/part.* > invoice-vault-windows-portable.zip
           sha256sum -c SHA256SUMS.txt
-          cat helper/part.* > invoice-vault-update.exe
-          sha256sum -c invoice-vault-update.sha256
+          FILES=$'invoice-vault-windows-portable.zip\nSHA256SUMS.txt\nlatest.json'
+          if ls helper/part.* >/dev/null 2>&1; then
+            cat helper/part.* > invoice-vault-update.exe
+            sha256sum -c invoice-vault-update.sha256
+            FILES="$FILES"$'\ninvoice-vault-update.exe\ninvoice-vault-update.sha256'
+          fi
           TAG=$(jq -r '.tag' latest.json)
           VER=$(jq -r '.version' latest.json)
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "version=$VER" >> "$GITHUB_OUTPUT"
+          {
+            echo "files<<EOF"
+            echo "$FILES"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
           ls -lh invoice-vault-windows-portable.zip SHA256SUMS.txt latest.json
 
       - name: Publish public GitHub Release
@@ -37,12 +46,7 @@ jobs:
           name: 发票台账 ${{ steps.meta.outputs.tag }}（Windows 独立桌面客户端）
           body_path: release_notes.md
           make_latest: true
-          files: |
-            invoice-vault-windows-portable.zip
-            SHA256SUMS.txt
-            invoice-vault-update.exe
-            invoice-vault-update.sha256
-            latest.json
+          files: ${{ steps.meta.outputs.files }}
 
       - name: Clean up temporary staging branch
         if: always()
